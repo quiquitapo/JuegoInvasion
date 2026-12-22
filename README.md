@@ -1,4 +1,4 @@
-# Super Invasores (Invasión Tentacular)
+# Super Invasores · Invasión 2.0
 
 **Eres el monstruo.** Un juego de acción para navegador, en vista cenital, en
 el que destrozas una ciudad entera mientras el ejército (y después sus jefes)
@@ -95,26 +95,18 @@ Algunos detalles que conviene saber:
 
 ## Personajes
 
-Hay seis. Cada uno tiene su propio ranking, sus skins y su forma de jugar.
+Hay tres. Cada uno tiene su propio ranking, sus skins y su forma de jugar.
 
 | Personaje | En una frase | Lo especial |
 |---|---|---|
-| **CRÍA** | La cría tentacular: devora, agarra y lanza todo lo que pilla. | El único que **evoluciona**: con 14 bajas pasa a **COLOSO**, más grande y con más vida, capaz de pasar por encima de los edificios hundiéndolos. |
+| **CRÍA** | La cría tentacular: devora, agarra y lanza todo lo que pilla. | El único que **evoluciona**: con 22 bajas pasa a **ACECHADOR** y con 44 a **COLOSO**, más grande, con más vida y capaz de pasar por encima de los edificios hundiéndolos. |
 | **VILTRUMITA** | Guerrero de traje gris que lo revienta todo a puñetazos. | **Vuelo hipersónico**. Atraviesa los edificios andando o volando y deja un boquete. El traje se mancha con la sangre de lo que mata. |
-| **DRAGÓN** | El dragón de tres cabezas. | Vuela sobre los tejados, muerde, barre calles con las alas y escupe rayos. Todo gasta estamina. |
-| **MÁQUINA ABERRANTE** | Máquina de guerra azul y oro, de un solo ojo. | Poca vida, pero se recompone con cada víctima. Coge carrerilla y cambia de arma (espada de plasma, ráfaga, escopeta, lanzacohetes). Incinera y salta con motosierras. |
-| **MAGO ABERRANTE** | Aberración con capa de hechicero que flota despacio. | Rayos, telequinesis, hielo, fuego, escudo y teletransporte. Todo gasta maná, que se recupera solo. |
-| **BOROS** | El dominador del universo, sin armadura. | Combos de puñetazos, carrera que atraviesa edificios, ráfagas de energía, patadas a cámara lenta y regeneración. Con el OVNI libera su **forma meteórica**. |
+| **MÁQUINA ABERRANTE** | Máquina de guerra de un solo ojo. | Poca vida, pero se recompone. Coge carrerilla y cambia de arma (espada de plasma, ráfaga, escopeta, lanzacohetes). Incinera y salta con motosierras. |
 
-Los personajes del viltrumita, el dragón y la cría tienen una **entrada
-cinematográfica** al empezar la partida:
+Los tres tienen una **entrada cinematográfica** al empezar la invasión.
 
-- El **viltrumita** llega del espacio, atraviesa un satélite y entra en la
-  atmósfera envuelto en fuego.
-- La **cría** sale de una alcancarilla.
-- El **dragón** pasa rozando la cámara.
-
-Cada una tiene su versión para el Mundo Alienígena.
+El código conserva otros tres personajes (dragón, mago y Boros), que en esta
+versión no se pueden elegir.
 
 ---
 
@@ -130,7 +122,7 @@ Todas las teclas se pueden cambiar en **Ajustes**. Las de fábrica son:
 | **Clic derecho** | Acción secundaria (lanzar, agarrar, rayos, cambiar de arma, telequinesis...) |
 | **E / Q** | Agarrar / lanzar (cría y viltrumita) |
 | **Z, C, X, R** | Habilidades de cada personaje |
-| **Doble toque de dirección** | Volar o correr (viltrumita, dragón, Boros) |
+| **Doble toque de dirección** | Volar (viltrumita) |
 | **P** o **Esc** | Pausa |
 
 Controles detallados por personaje (teclado y ratón):
@@ -141,19 +133,9 @@ Controles detallados por personaje (teclado y ratón):
 - **Viltrumita:** clic izquierdo golpea; mantenido, carga el golpe. Doble toque
   activa el vuelo hipersónico. Clic derecho agarra y lanza. Mantener C hace la
   **presa**: embiste, agarra al primero que pilla y lo lanza.
-- **Dragón:** clic izquierdo muerde y clic derecho echa rayos. Z da un aletazo.
-  Mantener C traza una embestida que remata con un coletazo. R ruge y recupera
-  estamina. Doble toque para volar.
 - **Máquina:** mantener una dirección acelera. Clic izquierdo ataca con el arma
   y clic derecho cambia de arma. Mantener Z apunta la incineración y al soltar
   la lanza. Mantener C salta con motosierras.
-- **Mago:** clic izquierdo lanza un rayo. Mantener clic derecho activa la
-  telequinesis. Z congela, C pone un escudo, X lanza una columna de fuego y R
-  teletransporta.
-- **Boros:** doble toque o mantener una dirección para correr. Clic izquierdo
-  hace un combo de puñetazos; mantenido, un puñetazo cargado. Mantener Z suelta
-  una ráfaga de energía. Mantener clic derecho prepara las patadas. Mantener C
-  da un golpe sombra, mantener X dispara el rayo del pecho y R cura.
 
 **En móvil y tableta** aparecen joysticks y botones en pantalla: el izquierdo
 para moverse y botones de habilidad que se mantienen, se apuntan y se sueltan.
@@ -171,32 +153,41 @@ apunta, y L3 corre o vuela.
 | **INVASIÓN** | 1 | El modo principal: supervivencia por puntaje contra el ejército y sus jefes. Cuenta para los rankings. |
 | **VS LEGENDARIO** | 1 | Duelos contra los jefes controlados por la CPU, uno tras otro. Entre combates eliges ventajas (más daño, más vida, regeneración...). Guarda tu récord de combates ganados. |
 | **CONTRA OTRO JUGADOR** | 2 (local o en línea) | Duelo de 2:30. Uno invade; el otro **manda al ejército**: gasta materiales en desplegar unidades donde quiera y gana más materiales dañando al invasor. Nunca cuenta para el ranking global. |
-| **DOBLE INVASIÓN** | 2 (en línea) | Cooperativo: los dos invasores contra el ejército y sus jefes. |
 | **Tutorial** | 1 | Un tutorial guiado para cada personaje, desde su ficha en el menú. |
 
-En línea, uno **crea una sala** y le pasa el **código** de cinco letras al otro,
-que se **une**. La partida va directamente de un dispositivo a otro (WebRTC);
-el servidor solo los presenta.
+### Jugar en línea
+
+1. **INVADIR → 2 JUGADORES → EN LÍNEA**.
+2. Uno escribe su nombre, elige su papel (**INVASOR** o **EJÉRCITO**) y pulsa
+   **CREAR SALA**. Sale un **código** de cinco letras.
+3. El otro escribe el código y pulsa **UNIRSE**. Toma el papel contrario.
+4. Cuando los dos están conectados, quien creó la sala pulsa **EMPEZAR**.
+
+El ejército puede cambiar de cámara: seguir al invasor o mirar su propia mira.
+La partida va directamente de un dispositivo a otro (WebRTC); el servidor solo
+los presenta. Necesita la API desplegada (ver
+[Despliegue](#despliegue-ranking-global-y-multijugador)).
+
+La invasión de un jugador se puede ver también en **3D**: se elige en su
+tarjeta, entre CLÁSICO y 3D.
 
 ---
 
 ## Mapas
 
-| Mapa | Ambiente | Enemigos |
-|---|---|---|
-| **CIUDAD** | La ciudad de siempre: calles, parques, comercios y bancos. | Policía, ejército humano y sus jefes. |
-| **MUNDO ALIENÍGENA** | Un planeta marciano de cúpulas y vehículos flotantes, con su música de bytebeat ("PLANETA ROJO"). | Centinelas, droides, bichos guerreros, murciélagos ácidos, trípodes y jefes marcianos; también caen meteoritos. |
-| **CASTIGO DIVINO** | El infierno: todo en ruinas, lava y lluvia roja. Se entra cayendo por un portal. | Las almas de los que mataste (vengativos), tropas deformes, amalgamas y jefes deformados. |
+Se juega en la **CIUDAD**: calles, callejones, parques, comercios y bancos, con
+edificios en los que se puede entrar. De vez en cuando se abren **portales**
+marcianos o del infierno por los que llegan sus tropas y sus jefes.
 
-Cada mapa tiene su propio ranking, local y global. En la tienda se compran
-además **skins de ciudad**: BLANCO Y NEGRO, CARTOON, CÓMIC, ANIME y STEAMPUNK,
-que cambian el aspecto de todo el mapa.
+En la tienda hay además **skins de ciudad** que cambian el aspecto de todo el
+mapa. El código conserva los otros dos mapas (Mundo Alienígena y Castigo
+Divino), que en esta versión no se pueden elegir.
 
 ---
 
 ## Enemigos y jefes
 
-El **Registro** del menú es una enciclopedia con **53 fichas**. Cada ficha
+El **Registro** del menú es una enciclopedia con **54 fichas**. Cada ficha
 explica a un enemigo y da un consejo para vencerlo, y se desbloquea al
 encontrártelo en partida. Además, cuando llega un tipo de enemigo nuevo aparece
 un aviso con su imagen bajo la barra de vida.
@@ -226,10 +217,9 @@ un aviso con su imagen bajo la barra de vida.
     MILLERS, REGENTE...).
   - Las skins de ciudad.
   - Una vista previa de cada cosa antes de comprarla.
-- **Logros:** 24 retos, por ejemplo derribar un OVNI con cada personaje,
-  completar el Registro o conquistar el planeta alien. Se ven en **LOGROS**,
+- **Logros:** 24 retos, por ejemplo derribar un OVNI o completar el Registro. Se ven en **LOGROS**,
   filtrados en conseguidos y pendientes.
-- **Rankings:** una tabla por personaje y por mapa.
+- **Rankings:** una tabla por personaje.
   - La **LOCAL** se guarda en tu navegador y funciona sin conexión.
   - La **GLOBAL** necesita el servidor. Nada se sube solo: al terminar pulsas
     **SUBIR AL GLOBAL**.
@@ -270,6 +260,7 @@ En el menú aparece un botón para **instalar como app** (si el navegador lo
 permite). Al instalarlo, el juego y su música se guardan en el dispositivo
 gracias a un *service worker* (`sw.js`), y se puede jugar **sin internet**.
 
+- Las peticiones a `/api/` nunca se guardan en caché: van siempre por la red.
 - **Sin conexión siguen funcionando:** el modo invasión, el VS legendario, el
   duelo local, la tienda, los logros y el ranking local.
 - **Necesitan red:** el ranking global y las salas en línea.
@@ -285,7 +276,7 @@ gracias a un *service worker* (`sw.js`), y se puede jugar **sin internet**.
 ├── index.html            el juego entero: HTML, CSS, JavaScript e imágenes incrustadas
 ├── sw.js                 service worker: caché para jugar sin conexión
 ├── manifest.webmanifest  datos de la app instalable (nombre, iconos, orientación)
-├── iconos/               iconos de la app (180, 192 y 512 px)
+├── iconos/               iconos de la app (180, 192, 512 px y adaptable)
 ├── musica/               pistas grabadas en MP3 (menús, registro y dos jefes)
 ├── api/
 │   ├── scores.js         función de servidor: ranking global      → /api/scores
@@ -301,7 +292,7 @@ gracias a un *service worker* (`sw.js`), y se puede jugar **sin internet**.
 - **Sin frameworks ni compilación.** Es JavaScript puro en un `<script>`
   dentro de `index.html`; se edita y se recarga. Los comentarios y los nombres
   del código están en español.
-- **Gráficos:** Canvas 2D. El mundo se dibuja con una transformación de escala
+- **Gráficos:** Canvas 2D (y WebGL 2 para la vista 3D). El mundo se dibuja con una transformación de escala
   `ZOOM * DPR` y la cámara (`camX`, `camY`) sigue al jugador. Los sprites son
   imágenes incrustadas en base64 (WebP o PNG) o se dibujan por código y se
   guardan en caché.
@@ -321,7 +312,7 @@ gracias a un *service worker* (`sw.js`), y se puede jugar **sin internet**.
 
 ### Mapa del código (`index.html`)
 
-El archivo es grande (unas 46.000 líneas). Lo más práctico es buscar por nombre
+El archivo es grande (unas 60.000 líneas). Lo más práctico es buscar por nombre
 de función. Las piezas principales:
 
 | Qué | Dónde buscar |

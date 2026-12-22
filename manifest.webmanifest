@@ -1,17 +1,19 @@
 {
-  "name": "Invasión",
+  "name": "Invasión 2.0",
   "short_name": "Invasión",
-  "description": "Eres el monstruo: arrasa la ciudad contra el ejército y sus jefes.",
+  "description": "Eres la cría alienígena: devora la ciudad.",
   "lang": "es",
-  "start_url": "/",
-  "scope": "/",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
   "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
   "orientation": "landscape",
-  "background_color": "#050a07",
+  "background_color": "#05070a",
   "theme_color": "#0b120d",
   "icons": [
-    { "src": "/iconos/icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "/iconos/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "/iconos/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "iconos/icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "iconos/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "iconos/icono-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }
