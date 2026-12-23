@@ -1,8 +1,8 @@
 // Invasión 2.0: deja el juego guardado para jugar sin conexión.
 // La página se pide primero a la red (para recibir las novedades) y, sin
 // conexión, sale la copia guardada; la música y los iconos, de la copia.
-const CACHE = 'invasion-v2';          // al cambiarlo se tira lo viejo (los iconos de antes, por ejemplo)
-const BASICOS = ['./', './index.html', './manifest.webmanifest', './iconos/icono-192.png', './iconos/icono-512.png', './iconos/icono-maskable-512.png', './iconos/icono-180.png',
+const CACHE = 'invasion-v3';          // al cambiarlo se tira lo viejo (los iconos de antes, por ejemplo)
+const BASICOS = ['./', './index.html', './manifest.webmanifest', './iconos/icono-192.png?v=3', './iconos/icono-512.png?v=3', './iconos/icono-maskable-512.png?v=3', './iconos/icono-180.png?v=3',
                  './musica/registro.mp3', './musica/ajustes.mp3', './musica/omnidroide.mp3', './musica/centurion.mp3'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(BASICOS.map(u => c.add(u).catch(() => {})))).then(() => self.skipWaiting()));
